@@ -1,3 +1,7 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "career-compass"
 version = "0.1.0"
@@ -11,4 +15,17 @@ dependencies = [
 dev = [
     "workers-py",
     "workers-runtime-sdk",
+]
+
+[tool.setuptools]
+py-modules = [
+    "app",
+    "career_market",
+    "careers",
+    "cloudflare_d1",
+    "cloudflare_worker",
+    "learning_engine",
+    "mentor_engine",
+    "server_supervisor",
+    "static_export",
 ]
