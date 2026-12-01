@@ -2,10 +2,13 @@
   "$schema": "https://developers.cloudflare.com/workers/wrangler/config-schema.json",
   "name": "careercompass",
   "main": "cloudflare_worker.py",
-  "compatibility_date": "2026-11-18",
-  "compatibility_flags": ["python_workers"],
+  "compatibility_date": "2026-11-28",
+  "compatibility_flags": ["python_workers_314"],
   "triggers": {
     "crons": ["17 0 * * *"]
+  },
+  "ai": {
+    "binding": "CareerWorker"
   },
   "assets": {
     "directory": "./",
@@ -16,7 +19,7 @@
     {
       "binding": "DB",
       "database_name": "career-compass",
-      "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID",
+      "database_id": "c05525ce-f8ad-4d82-a1aa-fb3caafd5e27",
       "migrations_dir": "migrations"
     }
   ],
