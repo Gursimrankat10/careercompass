@@ -3,7 +3,7 @@
   "name": "careercompass",
   "main": "cloudflare_worker.py",
   "compatibility_date": "2026-11-28",
-  "compatibility_flags": ["python_workers_314"],
+  "compatibility_flags": ["python_workers"],
   "triggers": {
     "crons": ["17 0 * * *"]
   },
